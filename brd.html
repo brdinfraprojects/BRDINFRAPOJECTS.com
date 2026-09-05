@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRD INFRAPROJECTS | Premium Real Estate & Construction</title>
+    <style>
+        :root {
+            --primary: #0f172a;    /* Charcoal Navy */
+            --accent: #dc2626;     /* Brand Red */
+            --light-bg: #f8fafc;   /* Light Gray Background */
+            --text-dark: #334155;  /* Body Text */
+            --white: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--light-bg); color: var(--text-dark); line-height: 1.6; }
+
+        /* Header Navigation */
+        header { background: var(--white); position: sticky; top: 0; box-shadow: 0 2px 10px rgba(0,0,0,0.08); z-index: 1000; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary); letter-spacing: -0.5px; }
+        .logo span { color: var(--accent); }
+        .nav-links { display: flex; list-style: none; gap: 2rem; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--primary); font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--accent); }
+        .btn-cta { background: var(--accent); color: var(--white); padding: 0.6rem 1.4rem; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
+        .btn-cta:hover { background: #b91c1c; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url(-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80') center/cover; color: var(--white); text-align: center; padding: 7rem 2rem; }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; font-weight: 700; }
+        .hero p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 2rem auto; color: #cbd5e1; }
+
+        /* Sections */
+        .section { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .section-title { text-align: center; font-size: 2rem; color: var(--primary); margin-bottom: 2.5rem; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--accent); margin: 0.5rem auto 0 auto; }
+
+        /* Project Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+        .card { background: var(--white); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); border: 1px solid #e2e8f0; }
+        .card-img { height: 220px; background-size: cover; background-position: center; position: relative; }
+        .badge { position: absolute; top: 15px; right: 15px; background: var(--accent); color: var(--white); padding: 0.3rem 0.8rem; font-size: 0.75rem; font-weight: 700; border-radius: 3px; text-transform: uppercase; }
+        .card-content { padding: 1.5rem; }
+        .card-content h3 { color: var(--primary); margin-bottom: 0.5rem; font-size: 1.4rem; }
+        .card-content p { font-size: 0.95rem; color: #64748b; margin-bottom: 1.2rem; }
+
+        /* Contact Section Grid */
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .info-box { background: var(--white); padding: 2rem; border-radius: 8px; border-left: 4px solid var(--accent); box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .info-box h4 { color: var(--primary); font-size: 1.1rem; margin-bottom: 0.5rem; }
+        .info-box p { color: #475569; font-size: 0.95rem; }
+
+        /* Footer */
+        footer { background: var(--primary); color: var(--white); padding: 3rem 2rem 1.5rem 2rem; margin-top: 4rem; }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-bottom { text-align: center; border-top: 1px solid #334155; padding-top: 1.5rem; font-size: 0.85rem; color: #94a3b8; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">BRD <span>INFRAPROJECTS</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+                <li><a href="tel:8018840064" class="btn-cta">Call Now</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Building Better Spaces. Creating Better Futures.</h1>
+        <p>Premium residential and commercial developments designed with modern infrastructure and long-term value in Bhubaneswar.</p>
+        <a href="#projects" class="btn-cta" style="padding: 0.8rem 2rem;">Explore Rashmi Avenue</a>
+    </section>
+
+    <section class="section" id="projects">
+        <h2 class="section-title">Featured Project</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=600&q=80');">
+                    <span class="badge">Residential</span>
+                </div>
+                <div class="card-content">
+                    <h3>RASHMI AVENUE</h3>
+                    <p><strong>Type:</strong> Residential Development<br>
+                    <strong>Location:</strong> Nandan Vihar, Kalarahanga, Patia, Bhubaneswar</p>
+                    <a href="#contact" class="btn-cta" style="display: block; text-align: center;">Enquire About Rashmi Avenue</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 class="section-title">Contact & Office Details</h2>
+        <div class="contact-grid">
+            <div class="info-box">
+                <h4>Office Address</h4>
+                <p>Flat no 101, NB Heights,<br>
+                Vaishnomata Vihar Phase 1,<br>
+                BALABHADRAPUR, Bhubaneswar,<br>
+                PIN - 751002</p>
+            </div>
+            <div class="info-box">
+                <h4>Phone Numbers</h4>
+                <p>+91 8018840064<br>+91 9437141822</p>
+            </div>
+            <div class="info-box">
+                <h4>Email Address</h4>
+                <p>brdinfraprojects65@gmail.com</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <h3>BRD INFRAPROJECTS</h3>
+                <p style="margin-top: 0.5rem; color: #94a3b8;">Delivering excellence in real estate and modern infrastructure development.</p>
+            </div>
+            <div>
+                <h4>Quick Reach</h4>
+                <p style="margin-top: 0.5rem; color: #94a3b8;">Nandan Vihar / Patia Projects<br>Bhubaneswar, Odisha</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BRD INFRAPROJECTS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRD INFRAPROJECTS | Building Better Spaces. Creating Better Futures.</title>
+    <style>
+        /* CSS Variables for Theme Switching */
+        :root {
+            --bg-main: #f8fafc;
+            --bg-card: #ffffff;
+            --bg-header: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --primary-navy: #0F172A;
+            --brand-red: #8B1B1B;
+            --border-color: #e2e8f0;
+            --shadow: rgba(0, 0, 0, 0.08);
+        }
+
+        [data-theme="dark"] {
+            --bg-main: #0B192C;
+            --bg-card: #1E293B;
+            --bg-header: #0F172A;
+            --text-main: #F1F5F9;
+            --text-muted: #94A3B8;
+            --border-color: #334155;
+            --shadow: rgba(0, 0, 0, 0.4);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; transition: background-color 0.3s, color 0.3s, border-color 0.3s; }
+        body { background-color: var(--bg-main); color: var(--text-main); line-height: 1.6; }
+
+        /* Header Navigation */
+        header { background: var(--bg-header); position: sticky; top: 0; box-shadow: 0 2px 10px var(--shadow); z-index: 1000; border-bottom: 1px solid var(--border-color); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0.8rem 2rem; }
+        .logo-img { height: 50px; width: auto; display: block; }
+        .nav-links { display: flex; list-style: none; gap: 2rem; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-main); font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--brand-red); }
+        
+        .nav-actions { display: flex; align-items: center; gap: 1rem; }
+        .theme-toggle { background: transparent; border: 1px solid var(--border-color); color: var(--text-main); padding: 0.5rem 0.8rem; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+        .theme-toggle:hover { border-color: var(--brand-red); color: var(--brand-red); }
+        
+        .btn-cta { background: var(--brand-red); color: #ffffff; padding: 0.6rem 1.4rem; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
+        .btn-cta:hover { background: #6E1313; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(11, 25, 44, 0.85), rgba(11, 25, 44, 0.85)), url('1000282132.jpg') center/cover; color: #ffffff; text-align: center; padding: 7rem 2rem; }
+        .hero-logo { max-width: 280px; margin-bottom: 1.5rem; background: #ffffff; padding: 12px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 0.8rem; font-weight: 700; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }
+        .hero p { font-size: 1.15rem; max-width: 700px; margin: 0 auto 2rem auto; color: #cbd5e1; }
+
+        /* Sections */
+        .section { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .section-title { text-align: center; font-size: 2rem; color: var(--text-main); margin-bottom: 2.5rem; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--brand-red); margin: 0.5rem auto 0 auto; }
+
+        /* Project Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+        .card { background: var(--bg-card); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px var(--shadow); border: 1px solid var(--border-color); }
+        .card-img-container { height: 280px; overflow: hidden; position: relative; }
+        .card-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+        .card:hover .card-img { transform: scale(1.03); }
+        .badge { position: absolute; top: 15px; right: 15px; background: var(--brand-red); color: #ffffff; padding: 0.3rem 0.8rem; font-size: 0.75rem; font-weight: 700; border-radius: 3px; text-transform: uppercase; }
+        .card-content { padding: 1.5rem; }
+        .card-content h3 { color: var(--text-main); margin-bottom: 0.5rem; font-size: 1.4rem; }
+        .card-content p { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.2rem; }
+
+        /* Contact Section Grid */
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .info-box { background: var(--bg-card); padding: 2rem; border-radius: 8px; border-left: 4px solid var(--brand-red); box-shadow: 0 2px 8px var(--shadow); border-top: 1px solid var(--border-color); border-right: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+        .info-box h4 { color: var(--text-main); font-size: 1.1rem; margin-bottom: 0.5rem; }
+        .info-box p { color: var(--text-muted); font-size: 0.95rem; }
+
+        /* Footer */
+        footer { background: var(--primary-navy); color: #ffffff; padding: 3rem 2rem 1.5rem 2rem; margin-top: 4rem; border-top: 1px solid var(--border-color); }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-logo { max-width: 220px; background: #ffffff; padding: 8px; border-radius: 6px; margin-bottom: 1rem; }
+        .footer-bottom { text-align: center; border-top: 1px solid #334155; padding-top: 1.5rem; font-size: 0.85rem; color: #94a3b8; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#home"><img src="1000556130.png" alt="BRD INFRAPROJECTS Logo" class="logo-img"></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()">🌙 Dark</button>
+                <a href="tel:8018840064" class="btn-cta">Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <img src="1000556130.png" alt="BRD INFRAPROJECTS Logo" class="hero-logo">
+        <h1>Building Better Spaces. Creating Better Futures.</h1>
+        <p>Premium residential and commercial developments engineered with structural excellence in Bhubaneswar.</p>
+        <a href="#projects" class="btn-cta" style="padding: 0.8rem 2rem;">Explore Rashmi Avenue</a>
+    </section>
+
+    <section class="section" id="projects">
+        <h2 class="section-title">Featured Project</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="1000282132.jpg" alt="Rashmi Avenue Building Rendering" class="card-img">
+                    <span class="badge">Residential</span>
+                </div>
+                <div class="card-content">
+                    <h3>RASHMI AVENUE</h3>
+                    <p><strong>Type:</strong> Premium Residential Apartment Complex<br>
+                    <strong>Location:</strong> Nandan Vihar, Kalarahanga, Patia, Bhubaneswar</p>
+                    <a href="#contact" class="btn-cta" style="display: block; text-align: center;">Enquire About Units</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 class="section-title">Contact & Office Details</h2>
+        <div class="contact-grid">
+            <div class="info-box">
+                <h4>Office Address</h4>
+                <p>Flat No 101, NB Heights,<br>
+                Vaishnomata Vihar Phase 1,<br>
+                BALABHADRAPUR, Bhubaneswar,<br>
+                PIN - 751002</p>
+            </div>
+            <div class="info-box">
+                <h4>Phone Numbers</h4>
+                <p><a href="tel:8018840064" style="color: inherit; text-decoration: none;">+91 8018840064</a><br>
+                <a href="tel:9437141822" style="color: inherit; text-decoration: none;">+91 9437141822</a></p>
+            </div>
+            <div class="info-box">
+                <h4>Email Address</h4>
+                <p><a href="mailto:brdinfraprojects65@gmail.com" style="color: inherit; text-decoration: none;">brdinfraprojects65@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <img src="1000556130.png" alt="BRD INFRAPROJECTS Logo" class="footer-logo">
+                <p style="color: #94a3b8; font-size: 0.9rem;">Building Better Spaces. Creating Better Futures.</p>
+            </div>
+            <div>
+                <h4>Headquarters</h4>
+                <p style="margin-top: 0.5rem; color: #94a3b8; font-size: 0.9rem;">BALABHADRAPUR, Bhubaneswar - 751002<br>Odisha, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BRD INFRAPROJECTS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            const btn = document.getElementById('themeToggleBtn');
+            if (body.getAttribute('data-theme') === 'dark') {
+                body.removeAttribute('data-theme');
+                btn.innerHTML = '🌙 Dark';
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                btn.innerHTML = '☀️ Light';
+            }
+        }
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRD INFRAPROJECTS | Building Better Spaces. Creating Better Futures.</title>
+    <style>
+        /* CSS Variables for Theme Switching */
+        :root {
+            /* Light Mode: Forest Green & Saffron Yellow Theme */
+            --bg-main: #f0fDF4;         /* Soft Light Forest Tint */
+            --bg-card: #ffffff;
+            --bg-header: #064e3b;       /* Deep Forest Green Header */
+            --text-main: #022c22;       /* Very Dark Green Text */
+            --text-muted: #166534;      /* Muted Forest Text */
+            --nav-text: #ffffff;        /* Header Links Text */
+            --primary-navy: #064e3b;    /* Primary Forest Green */
+            --brand-accent: #d97706;    /* Vibrant Saffron Yellow/Gold */
+            --border-color: #bbf7d0;
+            --shadow: rgba(6, 78, 59, 0.1);
+            --logo-bg: #ffffff;
+            --logo-border: transparent;
+        }
+
+        [data-theme="dark"] {
+            /* Dark Mode Theme */
+            --bg-main: #0B192C;
+            --bg-card: #1E293B;
+            --bg-header: #0F172A;
+            --text-main: #F1F5F9;
+            --text-muted: #94A3B8;
+            --nav-text: #F1F5F9;
+            --primary-navy: #0F172A;
+            --brand-accent: #dc2626;     /* Red Accent for Dark Mode */
+            --border-color: #334155;
+            --shadow: rgba(0, 0, 0, 0.4);
+            /* Dark Mode Red & White Logo Styling */
+            --logo-bg: #ffffff;
+            --logo-border: #dc2626;      /* Red Border for Contrast */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; transition: background-color 0.3s, color 0.3s, border-color 0.3s; }
+        body { background-color: var(--bg-main); color: var(--text-main); line-height: 1.6; }
+
+        /* Header Navigation */
+        header { background: var(--bg-header); position: sticky; top: 0; box-shadow: 0 2px 10px var(--shadow); z-index: 1000; border-bottom: 1px solid var(--border-color); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0.8rem 2rem; }
+        
+        /* Red and White Logo Styling for Header */
+        .logo-box { background: var(--logo-bg); border: 2px solid var(--logo-border); padding: 4px 10px; border-radius: 6px; display: inline-block; }
+        .logo-img { height: 45px; width: auto; display: block; }
+        
+        .nav-links { display: flex; list-style: none; gap: 2rem; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--nav-text); font-weight: 600; transition: color 0.3s; }
+        .nav-links a:hover { color: var(--brand-accent); }
+        
+        .nav-actions { display: flex; align-items: center; gap: 1rem; }
+        .theme-toggle { background: transparent; border: 1px solid var(--brand-accent); color: var(--brand-accent); padding: 0.5rem 0.8rem; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+        .theme-toggle:hover { background: var(--brand-accent); color: #ffffff; }
+        
+        .btn-cta { background: var(--brand-accent); color: #ffffff; padding: 0.6rem 1.4rem; border-radius: 4px; text-decoration: none; font-weight: 600; transition: opacity 0.3s; }
+        .btn-cta:hover { opacity: 0.9; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(6, 78, 59, 0.88), rgba(6, 78, 59, 0.88)), url('1000282132.jpg') center/cover; color: #ffffff; text-align: center; padding: 6rem 2rem; }
+        [data-theme="dark"] .hero { background: linear-gradient(rgba(11, 25, 44, 0.88), rgba(11, 25, 44, 0.88)), url('1000282132.jpg') center/cover; }
+        .hero-logo-box { background: #ffffff; padding: 12px; border-radius: 8px; display: inline-block; margin-bottom: 1.5rem; box-shadow: 0 4px 12px rgba(0,0,0,0.2); border: 2px solid var(--brand-accent); }
+        .hero-logo { max-width: 260px; height: auto; display: block; }
+        .hero h1 { font-size: 2.5rem; margin-bottom: 0.8rem; font-weight: 700; text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+        .hero p { font-size: 1.15rem; max-width: 700px; margin: 0 auto 2rem auto; color: #e2e8f0; }
+
+        /* Sections */
+        .section { max-width: 1200px; margin: 0 auto; padding: 4rem 2rem; }
+        .section-title { text-align: center; font-size: 2rem; color: var(--text-main); margin-bottom: 2.5rem; position: relative; }
+        .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: var(--brand-accent); margin: 0.5rem auto 0 auto; }
+
+        /* Project Grid */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+        .card { background: var(--bg-card); border-radius: 8px; overflow: hidden; box-shadow: 0 4px 10px var(--shadow); border: 1px solid var(--border-color); }
+        .card-img-container { height: 280px; overflow: hidden; position: relative; }
+        .card-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s; }
+        .card:hover .card-img { transform: scale(1.03); }
+        .badge { position: absolute; top: 15px; right: 15px; background: var(--brand-accent); color: #ffffff; padding: 0.3rem 0.8rem; font-size: 0.75rem; font-weight: 700; border-radius: 3px; text-transform: uppercase; }
+        .card-content { padding: 1.5rem; }
+        .card-content h3 { color: var(--text-main); margin-bottom: 0.5rem; font-size: 1.4rem; }
+        .card-content p { font-size: 0.95rem; color: var(--text-muted); margin-bottom: 1.2rem; }
+
+        /* Contact Section Grid */
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .info-box { background: var(--bg-card); padding: 2rem; border-radius: 8px; border-left: 5px solid var(--brand-accent); box-shadow: 0 2px 8px var(--shadow); border-top: 1px solid var(--border-color); border-right: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
+        .info-box h4 { color: var(--text-main); font-size: 1.1rem; margin-bottom: 0.5rem; }
+        .info-box p { color: var(--text-muted); font-size: 0.95rem; }
+
+        /* Footer */
+        footer { background: var(--primary-navy); color: #ffffff; padding: 3rem 2rem 1.5rem 2rem; margin-top: 4rem; border-top: 1px solid var(--border-color); }
+        .footer-content { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        .footer-logo-box { background: #ffffff; padding: 8px; border-radius: 6px; display: inline-block; margin-bottom: 1rem; }
+        .footer-logo { max-width: 200px; height: auto; display: block; }
+        .footer-bottom { text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1); padding-top: 1.5rem; font-size: 0.85rem; color: #cbd5e1; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#home" class="logo-box">
+                <img src="1000556130.png" alt="BRD INFRAPROJECTS Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()">🌙 Dark</button>
+                <a href="tel:8018840064" class="btn-cta">Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-logo-box">
+            <img src="1000556130.png" alt="BRD INFRAPROJECTS Logo" class="hero-logo">
+        </div>
+        <h1>Building Better Spaces. Creating Better Futures.</h1>
+        <p>Premium residential and commercial developments engineered with structural excellence in Bhubaneswar.</p>
+        <a href="#projects" class="btn-cta" style="padding: 0.8rem 2rem;">Explore Rashmi Avenue</a>
+    </section>
+
+    <section class="section" id="projects">
+        <h2 class="section-title">Featured Project</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-img-container">
+                    <img src="1000282132.jpg" alt="Rashmi Avenue Building Rendering" class="card-img">
+                    <span class="badge">Residential</span>
+                </div>
+                <div class="card-content">
+                    <h3>RASHMI AVENUE</h3>
+                    <p><strong>Type:</strong> Premium Residential Apartment Complex<br>
+                    <strong>Location:</strong> Nandan Vihar, Kalarahanga, Patia, Bhubaneswar</p>
+                    <a href="#contact" class="btn-cta" style="display: block; text-align: center;">Enquire About Units</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 class="section-title">Contact & Office Details</h2>
+        <div class="contact-grid">
+            <div class="info-box">
+                <h4>Office Address</h4>
+                <p>Flat No 101, NB Heights,<br>
+                Vaishnomata Vihar Phase 1,<br>
+                BALABHADRAPUR, Bhubaneswar,<br>
+                PIN - 751002</p>
+            </div>
+            <div class="info-box">
+                <h4>Phone Numbers</h4>
+                <p><a href="tel:8018840064" style="color: inherit; text-decoration: none;">+91 8018840064</a><br>
+                <a href="tel:9437141822" style="color: inherit; text-decoration: none;">+91 9437141822</a></p>
+            </div>
+            <div class="info-box">
+                <h4>Email Address</h4>
+                <p><a href="mailto:brdinfraprojects65@gmail.com" style="color: inherit; text-decoration: none;">brdinfraprojects65@gmail.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <div class="footer-logo-box">
+                    <img src="1000556130.png" alt="BRD INFRAPROJECTS Logo" class="footer-logo">
+                </div>
+                <p style="color: #cbd5e1; font-size: 0.9rem;">Building Better Spaces. Creating Better Futures.</p>
+            </div>
+            <div>
+                <h4>Headquarters</h4>
+                <p style="margin-top: 0.5rem; color: #cbd5e1; font-size: 0.9rem;">BALABHADRAPUR, Bhubaneswar - 751002<br>Odisha, India</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 BRD INFRAPROJECTS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            const body = document.body;
+            const btn = document.getElementById('themeToggleBtn');
+            if (body.getAttribute('data-theme') === 'dark') {
+                body.removeAttribute('data-theme');
+                btn.innerHTML = '🌙 Dark';
+            } else {
+                body.setAttribute('data-theme', 'dark');
+                btn.innerHTML = '☀️ Light';
+            }
+        }
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRD INFRAPROJECTS | Building Better Spaces. Creating Better Futures.</title>
+    <style>
+        /* CSS Variables for Theme Switching */
+        :root {
+            /* Light Mode: Forest Green & Saffron Yellow Theme */
+            --bg-main: #f0fDF4;         /* Soft Light Forest Tint */
+            --bg-card: #ffffff;
+            --bg-header: #064e3b;       /* Deep Forest Green Header */
+            --text-main: #022c22;       /* Very Dark Green Text */
+            --text-muted: #166534;      /* Muted Forest Text */
+            --nav-text: #ffffff;        /* Header Links Text */
+            --primary-navy: #064e3b;    /* Primary Forest Green */
+            --brand-accent: #d97706;    /* Vibrant Saffron Yellow/Gold */
+            --border-color: #bbf7d0;
+            --shadow: rgba(6, 78, 59, 0.1);
+            --logo-bg: #ffffff;
+            --logo-border: transparent;
+        }
+
+        [data-theme="dark"] {
+            /* Dark Mode Theme */
+            --bg-main: #0B192C;
+            --bg-card: #1E293B;
+            --bg-header: #0F172A;
+            --text-main: #F1F5F9;
+            --text-muted: #94A3B8;
+            --nav-text: #F1F5F9;
+            --primary-navy: #0F172A;
+            --brand-accent: #dc2626;     /* Red Accent for Dark Mode */
+            --border-color: #334155;
+            --shadow: rgba(0, 0, 0, 0.4);
+            --logo-bg: #ffffff;
+            --logo-border: #dc2626;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; transition: background-color 0.3s, color 0.3s, border-color 0.3s; }
+        body { background-color: var(--bg-main); color: var(--text-main); line-height: 1.6; }
+
+        /* Header Navigation */
+        header { background: var(--bg-header); position: sticky; top: 0; box-shadow: 0 2px 10px var(--shadow); z-index: 1000; border-bottom: 1px solid var(--border-color); }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0.8rem 2rem; }
+        
+        /* Red and White Logo Styling for Header */
+        .logo-box { background: var(--logo-bg); border: 2px solid var(--logo-border); padding: 4px 10px; border-radius: 6px; display: inline-block; }
+        .logo-img { height: 45px; width: auto; display: block; }
